@@ -115,6 +115,7 @@ export function footer() {
   <div class="frame foot__base"><p>© ${new Date().getFullYear()} ${esc(site.name)}</p><p><a href="/sitemap.xml">Sitemap</a> / <a href="/privacy-policy/">Privacy</a></p></div>
 </footer>
 <script src="/assets/js/dr.js?v=1" defer></script>
+<script src="/assets/js/formsubmit.js" data-site="Desert Ridge Epoxy" defer></script>
 </body>
 </html>`;
 }
