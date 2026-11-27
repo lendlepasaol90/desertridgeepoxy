@@ -77,6 +77,8 @@ export function renderContact() {
       <div class="rise">${consultForm({ id: 'contact-f', title: 'Project details', intro: 'Name, phone, email and project type are required.', notes: true, cta: 'Send request' })}</div>
       <div class="contact__side">
         <div class="info rise"><p class="label">Phone</p><p class="info__big"><a href="tel:${site.phone.tel}">${site.phone.display}</a></p><p>${site.hours}</p></div>
+        <div class="info rise"><p class="label">Email</p><p><a href="mailto:${site.email}">${site.email}</a></p></div>
+        <div class="info rise"><p class="label">Address</p><p>${site.address.street}<br>${site.address.city}, ${site.address.state} ${site.address.zip}</p></div>
         <div class="info rise"><p class="label">Process</p><ol><li>We confirm details and schedule a visit.</li><li>On site: slab review, moisture test, samples.</li><li>You receive a written proposal.</li><li>Installation is scheduled around you.</li></ol></div>
         <div class="info rise"><p class="label">Coverage</p><p>Desert Ridge and north Phoenix, including Kierland, North Scottsdale and Deer Valley. <a href="/service-areas/">Details</a></p></div>
       </div>

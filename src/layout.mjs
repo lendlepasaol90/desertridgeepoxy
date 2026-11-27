@@ -105,6 +105,8 @@ export function footer() {
       <a class="logo" href="/"><span class="logo__box" aria-hidden="true">Logo</span><span class="logo__txt">Desert Ridge <i>Epoxy</i></span></a>
       <p>Architectural floor coatings for homes and businesses in Desert Ridge and north Phoenix.</p>
       <a class="foot__tel" href="tel:${site.phone.tel}">${site.phone.display}</a>
+      <p class="foot__small"><a href="mailto:${site.email}">${site.email}</a></p>
+      <p class="foot__small">${site.address.street}<br>${site.address.city}, ${site.address.state} ${site.address.zip}</p>
       <p class="foot__small">${site.hours}</p>
     </div>
     <nav aria-label="Footer services"><p class="foot__h">Services</p><ul>${services.map((s) => `<li><a href="/${s.slug}/">${s.name}</a></li>`).join('')}</ul></nav>
@@ -125,8 +127,9 @@ export const businessSchema = () => {
   const s = {
     '@context': 'https://schema.org', '@type': 'HomeAndConstructionBusiness', '@id': bizId,
     name: site.name, url: `${site.domain}/`, image: site.domain + site.ogImage,
-    description: 'Residential, garage, outdoor and commercial epoxy floor coatings for Desert Ridge and north Phoenix, Arizona.',
-    address: { '@type': 'PostalAddress', addressLocality: 'Phoenix', addressRegion: 'AZ', addressCountry: 'US' },
+    description: site.description, keywords: site.keywords.join(', '),
+    email: site.email, openingHours: site.openingHours, founder: { '@type': 'Person', name: site.owner },
+    address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.state, postalCode: site.address.zip, addressCountry: 'US' },
     geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
     areaServed: ['Desert Ridge, Phoenix, AZ', 'Phoenix, AZ', 'Scottsdale, AZ', 'Cave Creek, AZ'].map((n) => ({ '@type': 'Place', name: n })),
     knowsAbout: services.map((s) => s.name),

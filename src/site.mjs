@@ -1,15 +1,21 @@
 // Site-wide configuration for Desert Ridge Epoxy.
-// PHONE: replace the placeholder below once the business line is live.
 export const site = {
-  name: 'Desert Ridge Epoxy',
+  name: 'Desert Ridge Epoxy Flooring',
   domain: 'https://desertridgeepoxy.com',
   city: 'Desert Ridge',
   locality: 'Phoenix',
   state: 'AZ',
-  phone: { display: '(480) 000-0000', tel: '+14800000000', placeholder: true },
+  phone: { display: '(602) 905-0060', tel: '+16029050060', placeholder: false },
+  email: 'info@desertridgeepoxy.com',
+  address: { street: '18625 N Tatum Blvd #1650', city: 'Phoenix', state: 'AZ', zip: '85050' },
+  owner: 'Nathan Bromwell',
+  category: 'Flooring Contractor',
+  description: 'Desert Ridge Epoxy specializes in transforming ordinary concrete into beautiful, functional flooring throughout Desert Ridge, North Phoenix, and surrounding Arizona communities. Our services include garage floor coatings, decorative flake flooring, metallic epoxy, patio coatings, and commercial concrete flooring. We offer epoxy, polyaspartic, and polyurea coating options designed for durability, easy maintenance, and everyday use. From modern residential garages to busy commercial spaces, we focus on proper concrete preparation, attractive finishes, and attention to detail. Choose from a variety of colors, textures, and finishes to complement your property and protect your concrete surfaces.',
+  keywords: ['Desert Ridge Epoxy Flooring', 'Epoxy flooring contractor in Desert Ridge, AZ', 'Desert Ridge Epoxy Flooring Contractor', 'Epoxy Flooring company in Desert Ridge, AZ', 'Desert Ridge Epoxy Flooring Company'],
   geo: { lat: 33.6789, lng: -111.9718 },
-  mapQuery: 'Desert Ridge, Phoenix, AZ 85050',
-  hours: 'Weekdays 7:00–5:30 · Saturdays by appointment',
+  mapQuery: '18625 N Tatum Blvd, Phoenix, AZ 85050',
+  hours: 'Mon–Sat 7am–6pm · Sunday closed',
+  openingHours: 'Mo-Sa 07:00-18:00',
   ogImage: '/images/hero/modern-space-with-reflective-epoxy-floor-1200.webp',
 };
 

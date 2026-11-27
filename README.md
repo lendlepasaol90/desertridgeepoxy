@@ -31,7 +31,7 @@ No dependencies are required to build (Node 18+). Deploying needs `wrangler` (fe
 
 ## Before launch
 
-1. **Phone number** — replace the placeholder in `src/site.mjs` (`phone.display`, `phone.tel`) and set `placeholder: false` so it is added to the LocalBusiness schema. Then `npm run build`.
+1. **Business details** — done. Name, phone, email, address, hours, owner, category, description and keywords are in `src/site.mjs`. Run `npm run build` after any change.
 2. **Logo** — replace the `.logo__box` placeholder in `src/layout.mjs` with an `<img>` (the header slot sits left of the wordmark; a wide logo up to ~220×48 also fits).
 3. **Lead delivery** — set one of these on the Worker (Settings → Variables & Secrets):
    - `LEAD_WEBHOOK_URL` — any HTTPS endpoint that accepts JSON (Zapier, Make, n8n, CRM webhook), or
